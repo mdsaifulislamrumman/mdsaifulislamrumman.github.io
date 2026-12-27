@@ -19,7 +19,7 @@
         <img src="${esc(ROOT + p.image)}" alt="${esc(p.imageAlt)}" width="1330" height="665" loading="lazy" decoding="async">
         <span class="zoom-hint">${ICON_ZOOM} Enlarge</span>
       </button>` : '';
-    const files = (p.files || []).map(f => `<a class="btn btn-secondary btn-sm" href="${esc(ROOT + f.path)}" download>${ICON_DL}<span>${esc(f.label)}</span></a>`).join('');
+    const files = (p.files || []).filter(f => f.label !== 'Explore project').map(f => `<a class="btn btn-secondary btn-sm" href="${esc(ROOT + f.path)}" download>${ICON_DL}<span>${esc(f.label)}</span></a>`).join('');
     const highlights = (p.highlights || []).map(h => `<li>${esc(h)}</li>`).join('');
     return `
       <article class="card project-card project-card--stack reveal" id="${esc(p.id)}">
@@ -32,7 +32,7 @@
           <p>${esc(p.description)}</p>
           ${highlights ? `<ul class="check-list">${highlights}</ul>` : ''}
           <div class="tag-list" aria-label="Tools used">${(p.tools || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
-          <div class="btn-group">${p.showcase ? `<a class="btn btn-primary btn-sm" href="#dashboard-showcase">Explore the data</a>` : ''}${files}</div>
+          <div class="btn-group">${p.detailPage ? `<a class="btn btn-primary btn-sm" href="${esc(ROOT + p.detailPage)}">Explore Project</a>` : (p.showcase ? `<a class="btn btn-primary btn-sm" href="#dashboard-showcase">Explore the data</a>` : '')}${files}</div>
         </div>
       </article>`;
   };

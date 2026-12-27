@@ -12,14 +12,101 @@
         "Slicers for region, product category, customer type and sales channel, plus date timelines",
         "Charts for revenue by month, region, product category and sales channel, and a top-5 products view"
       ],
-      "tools": ["Microsoft Excel", "PivotTables", "Pivot Charts", "Slicers & Timelines", "Data Visualization", "KPI Analysis"],
+      "tools": [
+        "Microsoft Excel",
+        "PivotTables",
+        "Pivot Charts",
+        "Slicers & Timelines",
+        "Data Visualization",
+        "KPI Analysis"
+      ],
       "image": "projects/excel-dashboard/preview.png",
       "imageAlt": "Screenshot of the Sales Performance Dashboard in Excel showing KPI cards, slicers and revenue charts",
       "folder": "projects/excel-dashboard/",
       "showcase": true,
       "files": [
-        { "label": "Dataset (.xlsx)", "path": "projects/excel-dashboard/sales_data.xlsx" },
-        { "label": "Dashboard (.xlsm)", "path": "projects/excel-dashboard/dashboard.xlsm" }
+        {
+          "label": "Dataset (.xlsx)",
+          "path": "projects/excel-dashboard/sales_data.xlsx"
+        },
+        {
+          "label": "Dashboard (.xlsm)",
+          "path": "projects/excel-dashboard/dashboard.xlsm"
+        }
+      ]
+    },
+    {
+      "id": "hrm-analysis",
+      "published": true,
+      "title": "HRM Analysis Dashboard",
+      "category": "Excel · Workforce Analytics",
+      "description": "A workforce analytics dashboard built from employee-level data, supporting PivotTables and interactive filters. It presents headcount, attrition, tenure, department and division views.",
+      "highlights": [
+        "785 total employees and 561 active employees shown in the dashboard snapshot",
+        "Monthly headcount, department attrition and performance distribution views",
+        "Original macro-enabled workbook with 5 worksheets"
+      ],
+      "tools": [
+        "Microsoft Excel",
+        "PivotTables",
+        "Pivot Charts",
+        "Slicers",
+        "Workforce KPI Analysis"
+      ],
+      "image": "projects/hrm-analysis/screenshots/01-dashboard-overview.webp",
+      "imageAlt": "HRM workforce dashboard overview showing filters, workforce KPIs and charts",
+      "folder": "projects/hrm-analysis/",
+      "detailPage": "pages/hrm-analysis.html",
+      "files": [
+        {
+          "label": "Explore project",
+          "path": "pages/hrm-analysis.html"
+        },
+        {
+          "label": "Original workbook (.xlsm)",
+          "path": "projects/hrm-analysis/files/HRM_Analysis_Dashboard.xlsm"
+        },
+        {
+          "label": "Project notes (.md)",
+          "path": "projects/hrm-analysis/documentation/Project_Overview.md"
+        }
+      ]
+    },
+    {
+      "id": "supply-chain-logistics",
+      "published": true,
+      "title": "Supply Chain & Logistics Operations",
+      "category": "Excel · Supply Chain Analytics",
+      "description": "An operational dashboard covering procurement value, freight costs, shipment flows, order status, carrier distribution and delivery activity.",
+      "highlights": [
+        "TPOV of $795.08M displayed in the supplied dashboard snapshot",
+        "Logistics cost and freight cost KPI reporting",
+        "14-sheet workbook with fact tables, dimensions, PivotTable and dashboard"
+      ],
+      "tools": [
+        "Microsoft Excel",
+        "PivotTables",
+        "Fact & Dimension Tables",
+        "Slicers",
+        "Logistics KPI Analysis"
+      ],
+      "image": "projects/supply-chain-logistics/screenshots/01-dashboard-overview.webp",
+      "imageAlt": "Supply chain and logistics dashboard overview showing filters, cost KPIs and operational charts",
+      "folder": "projects/supply-chain-logistics/",
+      "detailPage": "pages/supply-chain-logistics.html",
+      "files": [
+        {
+          "label": "Explore project",
+          "path": "pages/supply-chain-logistics.html"
+        },
+        {
+          "label": "Original workbook (.xlsm)",
+          "path": "projects/supply-chain-logistics/files/Supply_Chain_Logistics_Operations_Dashboard.xlsm"
+        },
+        {
+          "label": "Project notes (.md)",
+          "path": "projects/supply-chain-logistics/documentation/Project_Overview.md"
+        }
       ]
     },
     {
@@ -28,7 +115,9 @@
       "title": "Python Data Analysis (placeholder)",
       "category": "Python · Exploratory Data Analysis",
       "description": "Placeholder — add your project description here once the analysis is complete.",
-      "tools": ["Python"],
+      "tools": [
+        "Python"
+      ],
       "image": "",
       "imageAlt": "",
       "folder": "projects/python-analysis/",
@@ -40,7 +129,9 @@
       "title": "SQL Analysis (placeholder)",
       "category": "SQL · Data Retrieval",
       "description": "Placeholder — add your project description here once the analysis is complete.",
-      "tools": ["SQL"],
+      "tools": [
+        "SQL"
+      ],
       "image": "",
       "imageAlt": "",
       "folder": "projects/sql-analysis/",
@@ -52,7 +143,9 @@
       "title": "Power BI Dashboard (placeholder)",
       "category": "Power BI · Business Intelligence",
       "description": "Placeholder — add your project description here once the dashboard is complete.",
-      "tools": ["Power BI"],
+      "tools": [
+        "Power BI"
+      ],
       "image": "",
       "imageAlt": "",
       "folder": "projects/power-bi/",

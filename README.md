@@ -27,12 +27,12 @@ python -m http.server 8000      # then open http://localhost:8000
 ```
 my-portfolio/
 ├── index.html                  Home
-├── pages/                      about · skills · experience · education · training · projects · credentials
+├── pages/                      about · skills · experience · education · training · projects · credentials · contact
 ├── css/                        style.css (tokens + components) · responsive.css · animation.css
 ├── js/                         script.js (core) · projects.js · charts.js · credentials.js
 ├── assets/
-│   ├── images/                 profile.png · site-logo.webp
-│   ├── icons/                  apple-touch-icon.png
+│   ├── images/profile.png      ← your profile picture
+│   ├── icons/                  favicon.svg · apple-touch-icon.png
 │   └── documents/
 │       ├── resume.pdf          ← your CV
 │       └── credentials/        experience · appreciation · recommendation · employment-verification · professional-recognition · previews
@@ -55,8 +55,19 @@ my-portfolio/
 
 ## Notes
 
-
+- **Contact form:** a static site has no server, so the form opens the visitor's email app with the message pre-filled (`mailto:`). To receive messages directly, connect a free form service such as Formspree and set it as the form `action`.
 - **Chart.js** loads from the jsDelivr CDN (pinned to v4.4.7). If it cannot load, the page automatically shows the same data as an accessible table. To self-host, download `chart.umd.js` into `js/` and change the `<script>` tag in `pages/projects.html`.
 - **Fonts:** Inter from Google Fonts, with a system-font fallback.
 - **Accessibility:** skip link, keyboard-friendly navigation, visible focus states, ARIA on the menu/tabs/dialogs, and `prefers-reduced-motion` support (heading zoom, magnetic buttons and reveal animations are disabled/simplified). Hover effects only apply on mouse/trackpad devices.
 - The Python / SQL / Power BI project folders are **placeholders** (`"published": false`). Nothing is shown publicly until you add real work and publish it.
+
+
+## Integrated portfolio projects
+
+Two additional original Excel case studies are published:
+- `pages/hrm-analysis.html` — HRM Analysis Dashboard.
+- `pages/supply-chain-logistics.html` — Supply Chain & Logistics Operations.
+
+Each case study includes a three-view dashboard gallery, project overview, objectives, analytical scope, methodology, workbook structure, visible dashboard snapshot figures, and downloads for the original `.xlsm` workbook and project notes. The three gallery images per project consist of the full supplied dashboard image plus two focused views cropped from that same authentic dashboard screenshot; no synthetic dashboard content or duplicated gallery slides are used.
+
+The official logo is stored at `assets/logo/Logo.webp`; favicon assets are in `assets/icons/`.
